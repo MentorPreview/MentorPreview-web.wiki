@@ -7,6 +7,7 @@ https://mentor-preview.herokuapp.com
 |:---:|:---:|:---:|
 |/course/mentors|`"identifier": <コースのidentifier(下に書いているもの)>`|POST|
 |/mentors|なし|POST|
+|/camps|なし|POST|
 
 ## 詳細
 ### /course/mentors
