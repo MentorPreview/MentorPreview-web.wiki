@@ -58,6 +58,41 @@ Response
 }
 ```
 
+## /camps
+Method: POST
+
+Parameter: なし
+
+response:
+```
+{
+  "response" : {
+    "camps" : [
+      {
+        "end_date" : "2017-07-13T00:00:00.000Z",
+        "campus" : {
+          "id" : 157,
+          "official_name" : "青山学院大学 相模原キャンパス",
+          "created_at" : "2017-10-26T18:40:48.187Z",
+          "img_url" : ".\/assets\/images\/campus\/aoyama.jpg",
+          "lat" : 35.566699999999997,
+          "address" : "神奈川県相模原市中央区淵野辺5-10-1",
+          "university_name" : "青山学院",
+          "campus_name" : "相模原キャンパス",
+          "common_name" : "青山",
+          "updated_at" : "2017-10-26T18:40:48.187Z",
+          "postal_code" : "",
+          "lng" : 139.402253
+        },
+        "name" : "7工学院大学附属",
+        "start_date" : "2017-07-11T00:00:00.000Z",
+        "img_url" : "https:\/\/mentor-preview.herokuapp.com\/assets\/images\/camp\/summer2017.png"
+      }
+    ]
+  }
+}
+```
+
 
 ## コースidentifier一覧
 
